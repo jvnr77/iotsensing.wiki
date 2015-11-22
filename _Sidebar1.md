@@ -1,4 +1,4 @@
-### [IoT Sensing](https://github.com/jvnr77/iotsensing/wiki/IoTSensing)
+### [IoT Sensing](https://github.com/jvnr77/iotsensing/wiki/IoT-Sensing)
 ##### 1. Introduction
 ##### 2. Architecture
 ##### 3. Sensor Study
