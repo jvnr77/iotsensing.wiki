@@ -1,0 +1,3 @@
+Refer: http://www.mentalmunition.com/2013/09/understanding-air-pollution-with-simple.html
+
+Outdoor air pollution, in the most extreme cases, can be immediately identified even without any special training. It casts a haze over cities, collects on streets and buildings, and provides dramatic fodder for the news. Even when the air pollution isn't actually visible, we can smell when something isn't quite right.
