@@ -2,3 +2,6 @@
 ##### 1. Introduction
 ##### 2. Architecture
 ##### 3. Sensor Study
+##### 4. Data Uploading
+##### 5. Data Analysis
+##### 6. Applications
