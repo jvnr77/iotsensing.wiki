@@ -9,4 +9,7 @@
 * #### Linux startup command   
 Edison login: root   
 Password: *******   
-root@Edison:~# systemctl start iotkit-agent
+root@Edison:~# systemctl start iotkit-agent   
+
+* #### Stream registeration command   
+Example:Temperature ---- iotkit-admin register temp temperature.v1.0 (You have to create temperature.v1.0 category at [link](https://dashboard.us.enableiot.com/ui/dashboard#/account) first)
