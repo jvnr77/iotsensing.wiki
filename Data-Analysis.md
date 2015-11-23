@@ -1,1 +1,1 @@
-#### [Indoor/outdoor data correlation study]()
+#### [Indoor/outdoor data correlation study](https://github.com/jvnr77/iotsensing/wiki/External-Data-comparison-links)
