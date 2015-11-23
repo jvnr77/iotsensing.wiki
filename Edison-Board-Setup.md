@@ -1,1 +1,2 @@
+#### [Assembling and connecting your board](https://software.intel.com/en-us/assembling-and-connecting-your-board)
 #### [Connecting your Intel Edison board using Wi-Fi](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi)
