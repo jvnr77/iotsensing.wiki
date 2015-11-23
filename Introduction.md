@@ -8,5 +8,5 @@
 
 * #### Linux startup command   
 Edison login: root   
-Password: *******
+Password: *******   
 root@Edison:~# systemctl start iotkit-agent
