@@ -1,0 +1,1 @@
+#### [Edison Board Setup](https://github.com/jvnr77/iotsensing/wiki/Edison-Board-Setup)
